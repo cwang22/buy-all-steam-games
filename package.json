@@ -5,13 +5,13 @@
         "build": "vite build"
     },
     "devDependencies": {
-        "@vitejs/plugin-vue": "^6.0.11",
-        "chart.js": "^4.6.2",
+        "@vitejs/plugin-vue": "^6.1.2",
+        "chart.js": "^4.6.4",
         "chartjs-adapter-date-fns": "^3.0.0",
         "date-fns": "^4.4.0",
-        "laravel-vite-plugin": "^3.2.1",
-        "vite": "^8.4.0",
-        "vue": "^3.5.46",
+        "laravel-vite-plugin": "^3.2.2",
+        "vite": "^8.4.6",
+        "vue": "^3.5.48",
         "vue-chartjs": "^5.3.7"
     },
     "type": "module"
