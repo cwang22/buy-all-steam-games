@@ -109,4 +109,17 @@ class HomepageTest extends TestCase
 
         $this->get('/?locale[]=zh')->assertSuccessful();
     }
+
+    #[Test]
+    public function title_link_keeps_the_current_locale()
+    {
+        // English first: the app instance, and so its locale, is shared between requests.
+        $this->get('/')
+            ->assertSuccessful()
+            ->assertSee('class="brand" href="'.url('/').'"', false);
+
+        $this->get('/?locale=zh')
+            ->assertSuccessful()
+            ->assertSee('class="brand" href="'.url('/?locale=zh').'"', false);
+    }
 }
