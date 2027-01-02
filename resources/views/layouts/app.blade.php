@@ -20,7 +20,7 @@
 <body>
 <header class="site-header">
     <div class="container">
-        <a class="brand" href="{{ url('/') }}">{{ __('Buy All Steam Games') }}</a>
+        <a class="brand" href="{{ url(($locale ?? 'en') === 'zh' ? '/?locale=zh' : '/') }}">{{ __('Buy All Steam Games') }}</a>
         <nav class="nav">
             @if(($locale ?? 'en') === 'zh')
                 <a href="{{ url('/?locale=en') }}" lang="en">EN</a><span class="current" lang="zh">中文</span>
